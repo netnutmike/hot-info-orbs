@@ -141,7 +141,7 @@ Show the phone screen next to the orb reacting.
 
 - **Orb firmware reflashed over USB 2026-10-17** (from the display-edge test
   back to main). That happened off camera, so shot S22 has to be staged with
-  the same command: `cd ~/code/hot-info-orbs-main && pio run -e
+  the same command: `cd ~/projects/hot-info-orbs-main && pio run -e
   esp32-s3-devkitc-1 -t upload`.
 - Check every page is ticked on `/settings` (the orb cycles pages again since
   the 2026-10-17 reflash). **Web Data and MQTT were ticked on 2026-10-17**

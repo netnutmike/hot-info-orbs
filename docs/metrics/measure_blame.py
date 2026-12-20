@@ -1,7 +1,7 @@
 """Attribute every line on a ref to scott / yang / upstream by git blame.
 
 Feeds the numbers in build.py (copy them over by hand, then rebuild).
-usage: measure_blame.py REPO REF   e.g. ~/code/hot-info-orbs origin/main
+usage: measure_blame.py REPO REF   e.g. ~/projects/hot-info-orbs origin/main
 Lines authored before 2026-01-01 count as upstream (upstream's last commit is
 2025-02; this repo's own work starts 2026-08). -w -M -C so a reformat or a
 file move does not re-attribute upstream lines.

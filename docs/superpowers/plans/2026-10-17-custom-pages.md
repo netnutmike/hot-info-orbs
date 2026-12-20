@@ -12,7 +12,7 @@
 
 ## Global Constraints
 
-- Work in the worktree `~/code/hot-info-orbs-main`, branch `custom-pages` (off `main` 454f340). Do not touch `xiao-esp32s3-plus`.
+- Work in the worktree `~/projects/hot-info-orbs-main`, branch `custom-pages` (off `main` 454f340). Do not touch `xiao-esp32s3-plus`.
 - `firmware/config/config.h` and `firmware/config/secrets.h` are git-ignored. **Never commit them.** Only the `.template` files are committed.
 - **Public repo.** No IP addresses, host names, site names, station IDs, tokens or passwords in any committed file, commit message or test record.
 - NVS keys ≤ 15 characters, namespace `orbs`, **no schema bump**; an absent key falls back to its default.

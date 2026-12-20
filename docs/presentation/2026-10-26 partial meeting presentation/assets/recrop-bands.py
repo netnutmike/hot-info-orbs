@@ -1,6 +1,6 @@
 from PIL import Image, ImageDraw
 import numpy as np, sys
-S='/private/tmp/claude-501/-Users-scottdube-code/1a1d0c10-8a25-4a4e-b325-e0e856045b0c/scratchpad/'
+S='/private/tmp/claude-501/-Users-scottdube-projects/1a1d0c10-8a25-4a4e-b325-e0e856045b0c/scratchpad/'
 OUT=S+'recrop/'
 # name -> (frame, box)
 boxes={

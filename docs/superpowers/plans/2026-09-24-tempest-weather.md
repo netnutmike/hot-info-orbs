@@ -754,7 +754,7 @@ In `handlePost`, before the dim equal-hours check:
 - [ ] **Step 6: Build without a token, then compare against main.** Scott's local `secrets.h` has no `TEMPEST_TOKEN` yet. Run `pio run` and `pio test -e native`. Expected: SUCCESS, flash within about ±300 bytes of Task 2's figure. That's the compiled-out proof: record both numbers.
 
 - [ ] **Step 7: Set up Scott's local files and build with the token.** Both files are git-ignored.
-  - Add `#define TEMPEST_TOKEN "<value>"` to `firmware/config/secrets.h`. The value comes from `/private/tmp/claude-501/-Users-scottdube-code/02bc8833-f4c7-4cc8-8417-be780123c14e/scratchpad/tempest_token`, written by a script that never prints it.
+  - Add `#define TEMPEST_TOKEN "<value>"` to `firmware/config/secrets.h`. The value comes from `/private/tmp/claude-501/-Users-scottdube-projects/02bc8833-f4c7-4cc8-8417-be780123c14e/scratchpad/tempest_token`, written by a script that never prints it.
   - Add the SLN and LRD station defaults to `firmware/config/config.h`, with the IDs from memory `info-orbs-project.md` and labels `"SLN"` and `"LRD"`.
   - Run `git status --short` and expect nothing from `firmware/config/`.
   - Run `pio run -e ota` and record the flash %. **Stop if it is ≥ 92%.**
